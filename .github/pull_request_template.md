@@ -20,7 +20,7 @@ closes #
     You can click on the checkbox to do this.
 -->
 
-- [ ] Review the [Contributing guidelines](CODE_OF_CONDUCT.md)
+- [ ] Review the [Code of Conduct](https://github.com/moleus/aws_quota_exporter/blob/main/CODE_OF_CONDUCT.md)
 - [ ] Run `pre-commit run -a` on your branch
 - [ ] Update your branch `git merge main`
 - [ ] Update documentation
